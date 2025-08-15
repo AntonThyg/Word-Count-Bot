@@ -1,0 +1,13 @@
+{
+    "tracked":[
+        "Enter your tracked words here",
+        "one word per line"
+    ],
+    "responses":[
+        "enter your randomized responses here",
+        "again one per line"
+    ],
+    "servers":[
+        "replace this line with your server id"
+    ]
+}
